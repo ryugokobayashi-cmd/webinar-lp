@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新規事業チームに絶対入れてはいけない人の特徴 — 登壇のご案内</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #0a0a0a; --ink-2: #3a3a3a; --ink-3: #707070; --ink-4: #a0a0a0;
+    --rule: #e0e0e0; --rule-light: #f0f0f0; --bg: #ffffff; --bg-2: #f9f9f9;
+    --serif: 'Georgia', serif;
+    --sans: 'Helvetica Neue', 'Arial', sans-serif;
+  }
+  body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 0 40px; height: 52px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(255,255,255,0.92); backdrop-filter: blur(10px);
+    border-bottom: 0.5px solid var(--rule);
+  }
+  .nav-logo { font-size: 12px; font-weight: 500; letter-spacing: 0.18em; color: var(--ink); text-decoration: none; }
+  .nav-label { font-size: 10px; letter-spacing: 0.2em; color: var(--ink-3); }
+
+  .hero { padding: 160px 40px 100px; max-width: 800px; margin: 0 auto; }
+  .hero-eyebrow { font-size: 10px; letter-spacing: 0.3em; color: var(--ink-3); text-transform: uppercase; margin-bottom: 28px; display: flex; align-items: center; gap: 12px; }
+  .hero-eyebrow::before { content: ''; display: block; width: 24px; height: 0.5px; background: var(--ink-3); }
+  .hero-title { font-family: var(--serif); font-size: clamp(30px, 4.5vw, 50px); font-weight: 700; line-height: 1.38; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 24px; }
+  .hero-title em { font-style: italic; color: var(--ink-3); }
+  .hero-sub { font-size: 15px; color: var(--ink-2); line-height: 1.9; max-width: 560px; font-weight: 300; }
+
+  .section-rule { border: none; border-top: 0.5px solid var(--rule); margin: 0 40px; }
+  section { padding: 80px 40px; max-width: 800px; margin: 0 auto; }
+  .section-num { font-size: 10px; letter-spacing: 0.25em; color: var(--ink-4); text-transform: uppercase; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+  .section-num::before { content: ''; display: block; width: 16px; height: 0.5px; background: var(--ink-4); }
+  h2 { font-family: var(--serif); font-size: clamp(20px, 2.8vw, 28px); font-weight: 700; line-height: 1.4; color: var(--ink); margin-bottom: 32px; }
+  p { font-size: 14px; color: var(--ink-2); line-height: 1.9; font-weight: 300; margin-bottom: 16px; }
+  p:last-child { margin-bottom: 0; }
+
+  .theme-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 32px; border: 0.5px solid var(--rule); }
+  .theme-item { padding: 24px 28px; border-right: 0.5px solid var(--rule); border-bottom: 0.5px solid var(--rule); }
+  .theme-item:nth-child(2n) { border-right: none; }
+  .theme-item:nth-last-child(-n+2) { border-bottom: none; }
+  .theme-letter { font-size: 10px; letter-spacing: 0.2em; color: var(--ink-4); font-weight: 500; margin-bottom: 8px; }
+  .theme-text { font-size: 13px; color: var(--ink-2); line-height: 1.7; font-weight: 300; }
+
+  .benefit-list { list-style: none; margin-top: 32px; }
+  .benefit-list li { display: flex; align-items: flex-start; gap: 20px; padding: 24px 0; border-bottom: 0.5px solid var(--rule-light); }
+  .benefit-list li:first-child { border-top: 0.5px solid var(--rule-light); }
+  .benefit-num { font-size: 10px; letter-spacing: 0.15em; color: var(--ink-4); font-weight: 500; min-width: 24px; padding-top: 2px; }
+  .benefit-body h3 { font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 6px; }
+  .benefit-body p { font-size: 13px; margin-bottom: 0; }
+
+  .flow-steps { margin-top: 32px; }
+  .flow-step { display: grid; grid-template-columns: 80px 1fr; gap: 0; align-items: stretch; }
+  .flow-step-left { display: flex; flex-direction: column; align-items: center; padding-top: 4px; }
+  .flow-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--ink); flex-shrink: 0; margin-top: 6px; }
+  .flow-line { flex: 1; width: 0.5px; background: var(--rule); margin-top: 6px; }
+  .flow-step:last-child .flow-line { display: none; }
+  .flow-step-right { padding: 0 0 36px 0; }
+  .flow-time { font-size: 10px; letter-spacing: 0.2em; color: var(--ink-4); font-weight: 500; margin-bottom: 6px; text-transform: uppercase; }
+  .flow-title { font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 6px; }
+  .flow-desc { font-size: 13px; color: var(--ink-3); font-weight: 300; line-height: 1.7; }
+
+  .host-card { display: grid; grid-template-columns: 80px 1fr; gap: 32px; align-items: flex-start; padding: 32px 0; border-top: 0.5px solid var(--rule); margin-top: 32px; }
+  .host-avatar { width: 80px; height: 80px; border-radius: 50%; background: var(--bg-2); border: 0.5px solid var(--rule); overflow: hidden; }
+  .host-avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .host-name { font-family: var(--serif); font-size: 18px; font-weight: 700; margin-bottom: 2px; }
+  .host-title { font-size: 11px; letter-spacing: 0.1em; color: var(--ink-4); margin-bottom: 12px; }
+  .host-bio { font-size: 13px; color: var(--ink-2); line-height: 1.8; font-weight: 300; }
+
+  footer { border-top: 0.5px solid var(--rule); padding: 24px 40px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--ink-4); letter-spacing: 0.08em; }
+
+  @media (max-width: 600px) {
+    nav { padding: 0 20px; }
+    .hero { padding: 120px 20px 60px; }
+    section { padding: 60px 20px; }
+    .section-rule { margin: 0 20px; }
+    .theme-grid { grid-template-columns: 1fr; }
+    .theme-item:nth-child(2n) { border-right: 0.5px solid var(--rule); }
+    .theme-item:nth-last-child(-n+2) { border-bottom: 0.5px solid var(--rule); }
+    .theme-item:last-child { border-bottom: none; }
+    .host-card { grid-template-columns: 1fr; gap: 16px; }
+    footer { flex-direction: column; gap: 8px; text-align: center; padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#">KAMON</a>
+  <span class="nav-label">Webinar Invitation</span>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">Webinar Guest Invitation</div>
+  <h1 class="hero-title">
+    新規事業チームに<br>
+    絶対入れてはいけない人の特徴<em>、</em><br>
+    いた方がいい人。
+  </h1>
+  <p class="hero-sub">
+    新規事業に関わってきた方なら、誰もが心当たりのある「あの人」。<br>
+    チームの生死を分ける人材論を、対談という形でリアルに語り合いませんか。
+  </p>
+</div>
+
+<hr class="section-rule">
+
+<!-- 01 CONCEPT -->
+<section>
+  <div class="section-num">01 — Concept</div>
+  <h2>概要</h2>
+  <p>新規事業の立ち上げに携わった方なら、誰もが思い当たる節があるはずです。「あの人がいなければうまくいっていたかもしれない」「あの人がいてくれたからここまで来られた」—— そんな人材論を、赤裸々に語り合う場がこのウェビナーです。</p>
+  <p>スタートアップ・大企業・アクセラレーター、それぞれの現場を知るゲストと代表の佐藤がファシリテーターとして対談。視聴者が「明日から使える視点」を持ち帰れるコンテンツをつくります。</p>
+</section>
+
+<hr class="section-rule">
+
+<!-- 02 THEMES -->
+<section>
+  <div class="section-num">02 — Themes</div>
+  <h2>テーマ案</h2>
+  <p style="margin-bottom: 0;">以下はテーマ案です。複数でも、他のテーマでも構いません。当日相談しながら調整もOKです。</p>
+  <div class="theme-grid">
+    <div class="theme-item">
+      <div class="theme-letter">A</div>
+      <div class="theme-text">新規事業チームに「絶対入れてはいけない」人の特徴——実体験と共に語る</div>
+    </div>
+    <div class="theme-item">
+      <div class="theme-letter">B</div>
+      <div class="theme-text">逆に「この人がいたから乗り越えられた」——チームに必要な人材とは何か</div>
+    </div>
+    <div class="theme-item">
+      <div class="theme-letter">C</div>
+      <div class="theme-text">スキルは高いのに新規事業に向かなかった人——何が違ったのか</div>
+    </div>
+    <div class="theme-item">
+      <div class="theme-letter">D</div>
+      <div class="theme-text">社内にいないなら外から——フリーランス・外部人材の正直な評価</div>
+    </div>
+    <div class="theme-item">
+      <div class="theme-letter">E</div>
+      <div class="theme-text">人選ミスに気づくタイミングと、その後どうしたか</div>
+    </div>
+    <div class="theme-item">
+      <div class="theme-letter">F</div>
+      <div class="theme-text">AI時代に新規事業チームの組み方はどう変わるか——今の率直な感覚</div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule">
+
+<!-- 03 FOR SPEAKERS -->
+<section>
+  <div class="section-num">03 — For Speakers</div>
+  <h2>登壇していただく方へ</h2>
+  <ul class="benefit-list">
+    <li>
+      <span class="benefit-num">01</span>
+      <div class="benefit-body">
+        <h3>準備はほぼ不要です</h3>
+        <p>スライド作成は弊社で対応します。事前の打ち合わせ30分で方向性を決め、あとは当日お話しいただくだけ。私が聞き手に徹します。</p>
+      </div>
+    </li>
+    <li>
+      <span class="benefit-num">02</span>
+      <div class="benefit-body">
+        <h3>あなたの経験が「誰かの道標」になる</h3>
+        <p>現場でしか得られない人材論は、同じ挑戦をする人にとって最も価値ある知見です。語ることで、あなたの経験が次の世代に受け継がれます。</p>
+      </div>
+    </li>
+    <li>
+      <span class="benefit-num">03</span>
+      <div class="benefit-body">
+        <h3>編集が入るので安心です</h3>
+        <p>収録後に編集を行います。言い過ぎたこと、後からカットしたい部分があれば対応可能。リラックスしてお話しください。</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<hr class="section-rule">
+
+<!-- 04 FLOW -->
+<section>
+  <div class="section-num">04 — Flow</div>
+  <h2>収録の流れ</h2>
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="flow-step-left"><div class="flow-dot"></div><div class="flow-line"></div></div>
+      <div class="flow-step-right">
+        <div class="flow-time">30 min — 事前打ち合わせ</div>
+        <div class="flow-title">テーマと方向性のすり合わせ</div>
+        <div class="flow-desc">話しやすいテーマを一緒に選びます。サクッと方針を確認するだけなので、肩の力を抜いてご参加ください。</div>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-step-left"><div class="flow-dot"></div><div class="flow-line"></div></div>
+      <div class="flow-step-right">
+        <div class="flow-time">60–90 min — 本編収録</div>
+        <div class="flow-title">対談形式で収録</div>
+        <div class="flow-desc">Zoomまたは対面（キャンピングカーでのお迎えも可）で収録。編集が入るのでリラックスして臨んでください。後からのカットにも対応します。</div>
+      </div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-step-left"><div class="flow-dot"></div><div class="flow-line"></div></div>
+      <div class="flow-step-right">
+        <div class="flow-time">After — 公開・お知らせ</div>
+        <div class="flow-title">確認後、公開</div>
+        <div class="flow-desc">編集完了後、公開前にご確認いただきます。公開日にSNS等でお知らせをお願いできるととても嬉しいです。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule">
+
+<!-- 05 HOST -->
+<section>
+  <div class="section-num">05 — Host</div>
+  <h2>ファシリテーターについて</h2>
+  <div class="host-card">
+    <div class="host-avatar">
+      <img src="https://assets.st-note.com/img/1758120389-mTEMYUifaZb2e6Gox4v3nz50.png" alt="佐藤 拓弥" onerror="this.style.display='none'">
+    </div>
+    <div>
+      <div class="host-name">佐藤 拓弥</div>
+      <div class="host-title">株式会社Kamon 代表取締役 — Takuya Sato</div>
+      <p class="host-bio">学生時代にHR領域で起業を経験。株式会社サーキュレーションにてコンサルタントとして新規事業・営業・人事・PRなど100件以上のプロジェクトを担当。プロシェアリング領域における全コンサルの中で営業成績TOPをキープし、月間MVP累計10回以上。Kamonでは新規事業責任者へ幅広く支援を行っている。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2025 Kamon Inc.</span>
+  <span>WEBINAR INVITATION</span>
+</footer>
+
+</body>
+</html>
